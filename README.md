@@ -4,7 +4,14 @@
 
 依存ライブラリ不要のローカルHTML診断ツール。診断結果を優先度別に整理して、改善方法まで確認できます。
 
-![品質レポートの画面（架空のサンプル）](docs/screenshot.png)
+[公開デモでレポートを試す](https://unify-bot.github.io/web-quality-audit/)
+
+```mermaid
+flowchart LR
+ A[診断ファイルを開く] --> B[優先度を選ぶ]
+ B --> C[診断項目を開く]
+ C --> D[改善方法を確認]
+```
 
 ## できること
 
